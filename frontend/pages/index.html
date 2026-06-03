@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | E-Commerce</title>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="nav-brand-search">
+                <a href="home.html" class="logo">E-Commerce</a>
+
+                <!-- Search bar: searches products by name -->
+                <form id="home-navbar-search" class="navbar-search">
+                    <input type="text" id="home-navbar-search-input" placeholder="Search products">
+                    <button type="submit">Search</button>
+                </form>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <p class="section-label">"SHOP SMART.LIVE BETTER"</p>
+                <h1>Best seller.Best price.Fast delivery.</h1>
+                <p>Discover quality products, shop with confidence, and enjoy a seamless checkout experience</p>
+                <a href="products.html" class="primary-button">View Products</a>
+            </div>
+        </section>
+
+        <section class="page-container">
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <a href="products.html?category=Electronics">
+                        <h2>ELECTRONICS</h2>
+                    </a>
+                </article>
+
+                <article class="feature-card">
+                    <a href="products.html?category=Fashion">
+                        <h2>FASHION</h2>
+                    </a>
+                </article>
+                <article class="feature-card">
+                    <a href="products.html?category=Sports">
+                        <h2>SPORTS</h2>
+                    </a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

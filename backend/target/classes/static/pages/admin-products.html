@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Products | E-Commerce</title>
+    <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="home.html" class="logo">E-Commerce</a>
+
+            <ul class="nav-links">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-container">
+        <section class="admin-layout">
+            <div class="form-panel">
+                <h1>Add Product</h1>
+                <form id="product-form">
+                    <label for="product-name">Product Name</label>
+                    <input type="text" id="product-name" required>
+
+                    <label for="product-description">Description</label>
+                    <textarea id="product-description" rows="4" required></textarea>
+
+                    <label for="product-price">Price</label>
+                    <input type="number" id="product-price" min="1" step="0.01" required>
+
+                    <label for="product-image">Image URL</label>
+                    <input type="text" id="product-image" value="../assets/images/product-placeholder.svg" required>
+
+                    <label for="product-category">Category</label>
+                    <select id="product-category" required>
+                        <option value="">Select category</option>
+                        <option value="Electronics">Electronics</option>
+                        <option value="Fashion">Fashion</option>
+                        <option value="Shoes">Shoes</option>
+                    </select>
+
+                    <button type="submit" class="primary-button">Save Product</button>
+                </form>
+                <p id="admin-message" class="message-text"></p>
+            </div>
+
+            <div>
+                <h1>Admin Product List</h1>
+                <div id="admin-products-container" class="admin-product-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../assets/js/admin-products.js"></script>
+</body>
+</html>

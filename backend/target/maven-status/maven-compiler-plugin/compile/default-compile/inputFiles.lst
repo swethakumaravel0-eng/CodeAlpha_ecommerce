@@ -1,0 +1,13 @@
+C:\Users\swetha\OneDrive\Desktop\ecommerceproject\backend\src\main\java\com\internship\ecommerce\config\CorsConfig.java
+C:\Users\swetha\OneDrive\Desktop\ecommerceproject\backend\src\main\java\com\internship\ecommerce\controller\AuthController.java
+C:\Users\swetha\OneDrive\Desktop\ecommerceproject\backend\src\main\java\com\internship\ecommerce\controller\PageController.java
+C:\Users\swetha\OneDrive\Desktop\ecommerceproject\backend\src\main\java\com\internship\ecommerce\controller\ProductController.java
+C:\Users\swetha\OneDrive\Desktop\ecommerceproject\backend\src\main\java\com\internship\ecommerce\dto\LoginRequest.java
+C:\Users\swetha\OneDrive\Desktop\ecommerceproject\backend\src\main\java\com\internship\ecommerce\dto\RegisterRequest.java
+C:\Users\swetha\OneDrive\Desktop\ecommerceproject\backend\src\main\java\com\internship\ecommerce\EcommerceApplication.java
+C:\Users\swetha\OneDrive\Desktop\ecommerceproject\backend\src\main\java\com\internship\ecommerce\model\Product.java
+C:\Users\swetha\OneDrive\Desktop\ecommerceproject\backend\src\main\java\com\internship\ecommerce\model\User.java
+C:\Users\swetha\OneDrive\Desktop\ecommerceproject\backend\src\main\java\com\internship\ecommerce\repository\ProductRepository.java
+C:\Users\swetha\OneDrive\Desktop\ecommerceproject\backend\src\main\java\com\internship\ecommerce\repository\UserRepository.java
+C:\Users\swetha\OneDrive\Desktop\ecommerceproject\backend\src\main\java\com\internship\ecommerce\service\ProductService.java
+C:\Users\swetha\OneDrive\Desktop\ecommerceproject\backend\src\main\java\com\internship\ecommerce\service\UserService.java
